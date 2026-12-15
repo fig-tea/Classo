@@ -1,10 +1,10 @@
-# Syllo
+# ClassDay
 
 一款本地优先的 Android 课程管理工具。支持 Android 8.0 及以上版本。
 
 ## 安装与更新
 
-从 [最新版本](https://github.com/fig-tea/Syllo/releases/latest) 下载 Syllo APK。已安装旧版时，请先在设置里导出完整备份，然后直接覆盖安装。卸载或清除应用数据会移除本机记录。
+从 [最新版本](https://github.com/fig-tea/ClassDay/releases/latest) 下载 ClassDay APK。已安装旧版时，请先在设置里导出完整备份，然后直接覆盖安装。卸载或清除应用数据会移除本机记录。
 
 ## 使用
 
@@ -17,4 +17,4 @@
 
 课程资料保存在设备上。换机前请导出 JSON 备份。在「设置 → 版本与自动更新」中可以关闭自动检查。更新检查访问 GitHub 正式版发布信息，不发送课程数据。安装更新需要用户确认。应用仅清理自身下载的临时安装包。
 
-从 0.1.6 起内置本仓库作为默认更新源。
+旧版 Syllo 用户可将更新源改为 fig-tea/ClassDay，或直接覆盖安装 ClassDay。
