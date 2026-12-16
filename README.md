@@ -1,10 +1,22 @@
-# ClassDay
+# Classo
 
 一款本地优先的 Android 课程管理工具。支持 Android 8.0 及以上版本。
 
 ## 安装与更新
 
-从 [最新版本](https://github.com/fig-tea/ClassDay/releases/latest) 下载 ClassDay APK。已安装旧版时，请先在设置里导出完整备份，然后直接覆盖安装。卸载或清除应用数据会移除本机记录。
+从 [最新版本](https://github.com/fig-tea/Classo/releases/latest) 下载 Classo APK。已安装旧版时，请先在设置里导出完整备份，然后直接覆盖安装。卸载或清除应用数据会移除本机记录。
+
+## 历史版本
+
+从 0.1.10 起保留各版原始安装包。点击版本号查看更新记录和 SHA-256。新版本也可在 [全部发布记录](https://github.com/fig-tea/Classo/releases) 查找。
+
+| 版本 | 类型 | 主要变化 | 下载 |
+| --- | --- | --- | --- |
+| [0.1.12](https://github.com/fig-tea/Classo/releases/tag/v0.1.12) | 正式版 | 更名为 Classo，更新仓库地址，包含 0.1.11 的改进 | [Classo APK](https://github.com/fig-tea/Classo/releases/download/v0.1.12/Classo-0.1.12.apk) |
+| [0.1.11](https://github.com/fig-tea/Classo/releases/tag/v0.1.11) | 测试版 | 月视图紧凑显示、考试时间轴、跟随和固定作息 | [ClassDay APK](https://github.com/fig-tea/Classo/releases/download/v0.1.11/ClassDay-0.1.11.apk) |
+| [0.1.10](https://github.com/fig-tea/Classo/releases/tag/v0.1.10) | 正式版 | 设置页增加手动检查更新 | [ClassDay APK](https://github.com/fig-tea/Classo/releases/download/v0.1.10/ClassDay-0.1.10.apk) |
+
+旧版若无法自动更新，请先导出完整备份，再直接覆盖安装最新版。历史 APK 供留存和测试，Android 通常不允许直接降级。请勿为降级而卸载未备份的应用。
 
 ## 使用
 
@@ -15,6 +27,6 @@
 
 ## 数据与网络
 
-课程资料保存在设备上。换机前请导出 JSON 备份。在「设置 → 版本与自动更新」中可以关闭自动检查。更新检查访问 GitHub 正式版发布信息，不发送课程数据。安装更新需要用户确认。应用仅清理自身下载的临时安装包。
+课程资料保存在设备上。换机前请导出 JSON 备份。在「设置 → 更新设置」中可以关闭自动检查。更新检查访问 GitHub 正式版发布信息，不发送课程数据。安装更新需要用户确认。应用仅清理自身下载的临时安装包。
 
-旧版 Syllo 用户可将更新源改为 fig-tea/ClassDay，或直接覆盖安装 ClassDay。
+旧版 Syllo 用户可将更新源改为 fig-tea/Classo，或直接覆盖安装 Classo。
