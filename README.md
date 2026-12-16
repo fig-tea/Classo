@@ -12,6 +12,7 @@
 
 | 版本 | 类型 | 主要变化 | 下载 |
 | --- | --- | --- | --- |
+| [0.1.16](https://github.com/fig-tea/Classo/releases/tag/v0.1.16) | 正式版 | 单次调课、调课记录与日程按时间混排 | [Classo APK](https://github.com/fig-tea/Classo/releases/download/v0.1.16/Classo-0.1.16.apk) |
 | [0.1.15](https://github.com/fig-tea/Classo/releases/tag/v0.1.15) | 正式版 | 应用内下载进度、实时速度和断线续传 | [Classo APK](https://github.com/fig-tea/Classo/releases/download/v0.1.15/Classo-0.1.15.apk) |
 | [0.1.14](https://github.com/fig-tea/Classo/releases/tag/v0.1.14) | 正式版 | 清理缓存、翻页反馈、课程性质识别与绩点关联 | [Classo APK](https://github.com/fig-tea/Classo/releases/download/v0.1.14/Classo-0.1.14.apk) |
 | [0.1.13](https://github.com/fig-tea/Classo/releases/tag/v0.1.13) | 正式版 | 下载进度、取消下载与失败重试 | [Classo APK](https://github.com/fig-tea/Classo/releases/download/v0.1.13/Classo-0.1.13.apk) |
