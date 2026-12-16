@@ -12,6 +12,7 @@
 
 | 版本 | 类型 | 主要变化 | 下载 |
 | --- | --- | --- | --- |
+| [0.1.14](https://github.com/fig-tea/Classo/releases/tag/v0.1.14) | 正式版 | 清理缓存、翻页反馈、课程性质识别与绩点关联 | [Classo APK](https://github.com/fig-tea/Classo/releases/download/v0.1.14/Classo-0.1.14.apk) |
 | [0.1.13](https://github.com/fig-tea/Classo/releases/tag/v0.1.13) | 正式版 | 下载进度、取消下载与失败重试 | [Classo APK](https://github.com/fig-tea/Classo/releases/download/v0.1.13/Classo-0.1.13.apk) |
 | [0.1.12](https://github.com/fig-tea/Classo/releases/tag/v0.1.12) | 正式版 | 更名为 Classo，更新仓库地址，包含 0.1.11 的改进 | [Classo APK](https://github.com/fig-tea/Classo/releases/download/v0.1.12/Classo-0.1.12.apk) |
 | [0.1.11](https://github.com/fig-tea/Classo/releases/tag/v0.1.11) | 测试版 | 月视图紧凑显示、考试时间轴、跟随和固定作息 | [ClassDay APK](https://github.com/fig-tea/Classo/releases/download/v0.1.11/ClassDay-0.1.11.apk) |
